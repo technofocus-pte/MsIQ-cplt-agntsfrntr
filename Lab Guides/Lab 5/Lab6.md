@@ -73,6 +73,9 @@ In this exercise, you will sign in to Microsoft 365 Copilot Chat as Priya Nair a
 
 1. From the left navigation menu, select **Agents**->**New Agent**.
 
+
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
+
    ![](./media/imagees1.png)
 
 2. Select **Skip**.
