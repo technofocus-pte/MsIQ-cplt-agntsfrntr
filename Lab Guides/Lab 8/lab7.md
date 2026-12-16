@@ -98,6 +98,9 @@ In your role as a Financial Analyst for Zava Retail, you joined a meeting with R
 ### Task 1: Summarize Meeting Notes
 
 1. Navigate to +++https://m365.cloud.microsoft+++, select **App Launcher** in the navigation pane.
+
+
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
   
     ![](./media/aa21.png)
 
