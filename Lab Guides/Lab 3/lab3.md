@@ -67,6 +67,8 @@ Before the agent can support workforce development, you must first build and con
 
 2. From the left navigation panel, click **Agents**->**New agents**.
 
+  **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
+
     ![](./media/imagees1.png)
    
 3. The **New Agent** page will be opened. Now click **Skip**.
