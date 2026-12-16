@@ -95,6 +95,9 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
 5. Expand **navigation pane**, and look for **Agents**->**New Agent**.
 
+
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
+
     ![](./media/img48.png)
 
 6. Click **Skip** to move to configure page.
