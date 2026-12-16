@@ -96,7 +96,10 @@ With your SharePoint site open and your frontline scenario selected, you will no
   
 1. Navigate back to the Microsoft Copilot window.
   
-2. In the **left navigation**, select **Agents**->**New Agent**. Select **Skip** to move to the agent configure page.
+2. In the **left navigation**, select **Agents**->**New Agent**. Select **Skip** to move to the agent configuration page.
+
+
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
 
    ![](./media/bb13.png)
    ![](./media/bb14.png)
