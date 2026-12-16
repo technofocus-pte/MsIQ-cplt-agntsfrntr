@@ -57,6 +57,8 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
 4. Explore the Copilot chat environment.
 
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
+
     ![](./media/imagees1.png)
 
 5. In the left **navigation pane**, look for **Agents**. Select **More agents**. In the **Agent Store** window, under
