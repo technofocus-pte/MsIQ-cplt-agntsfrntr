@@ -155,6 +155,7 @@ Access Microsoft 365 Copilot from your Microsoft 365 environment. This serves as
 1. Open new tab and navigate to +++https://m365.cloud.microsoft/chat/+++
 
 2. Select **Agents**->**More agents**. Locate and select **Planner Agent** under Build by Microsoft.
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
    ![](./media/imagee1.png)
    ![](./media/imagee2.png)
 
