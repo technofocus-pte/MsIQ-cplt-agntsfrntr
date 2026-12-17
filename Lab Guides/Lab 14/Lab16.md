@@ -1,7 +1,5 @@
 # Lab 13 - Orchestrating multi-agent AI for retail using Copilot Studio and Fabric
 
-### Estimated Duration: 60 Minutes
-
 ##Overview:
 
 Build an intelligent, multi-agent retail assistant using Microsoft Copilot Studio and Microsoft Fabric. In this lab, you will design and implement a customer-facing AI system that orchestrates across specialized agents to handle product discovery, customer support, policy queries, and real-time operational insights.
