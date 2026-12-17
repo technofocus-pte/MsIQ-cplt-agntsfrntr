@@ -35,7 +35,7 @@ Teams SDK is a suite of packages for building agents and applications on Microso
 
 ### Task 1 - Create a project
 
-1. Open Command Prompt and login into teams using the following command:
+1. Open Command Prompt as administrator and login into teams using the following command:
 
     `teams login`
 
@@ -63,23 +63,31 @@ Teams SDK is a suite of packages for building agents and applications on Microso
 
     `az login`
 
-5. Check the status of the Teams login. Make sure it shows Sideloading: enabled.
+5. Select the current user.
+   
+   ![](./media/img34.png)
+
+6. Enter +++1+++
+   
+   ![](./media/img35.png)
+   
+7. Check the status of the Teams login. Make sure it shows Sideloading: enabled.
 
     `teams status`
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image7.png)
 
-6. After successfully logging in, create a new project using the following command:
+8. After successfully logging in, create a new project using the following command:
 
     `teams project new python project-assistant --template echo`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/a1.png)
 
-7. Enter +++Y+++ and hit Enter. This confirms you want to scaffold a new Python-based Teams app named project-assistant using the echo template.
+9. Enter +++Y+++ and hit Enter. This confirms you want to scaffold a new Python-based Teams app named project-assistant using the echo template.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/a2.png)
 
-8. Move into the project:
+10. Move into the project:
 
     `cd project-assistant`
 
@@ -109,7 +117,7 @@ In this exercise, you will transform the starter Teams SDK echo application into
 
 ### Task 1: Create the Project Assistant agent in Teams SDK
 
-1. Open Visual Studio Code and open the **project-assistant** folder from C:\demouser
+1. Open Visual Studio Code and select open folder->in the pop-up window search **project-assistant** folder and select that folder to open.
   
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image13.png)
 
@@ -264,7 +272,8 @@ In this exercise, you will transform the starter Teams SDK echo application into
     >[!Note] skip_auth=True** is intended for local unauthenticated Playground testing, not the Teams channel. So when we move the agent to production, we should remove this.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image14.png)
-
+  
+3. Select CTRL+S. If you get an error while saving, select Save as administrator.
 
 ## Exercise 3 — Understand the Project Assistant Code(Read Only)
 
@@ -433,21 +442,23 @@ In this exercise, you start the Python application and verify its message-handli
 
     The HTTP server is now listening on port 3978.
 
-3. Now open a new command prompt. Test your agent locally without sideloading it into Teams, using the Microsoft 365 Agents Playground. So run the following command in the command prompt to open the M365 Agent Playground:
+3. Now open a new command prompt as administrator. Test your agent locally without sideloading it into Teams, using the Microsoft 365 Agents Playground. So run the following command in the command prompt to open the M365 Agent Playground:
 
     `agentsplayground -e http://localhost:3978/api/messages -c emulator`
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image21.png)
 
+    **Note**: Select Allow if you get any pop-up.
+
 4. Enter the following prompts:
 
-    `Prompt 1: +++Hello`
+    Prompt 1: +++Hello+++
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image22.png)
 
     ![A screenshot of a chat AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image23.png)
 
-    Prompt 2: +++ What is the current status of Project Phoenix?+++
+    Prompt 2: +++What is the current status of Project Phoenix?+++
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2010/media/image24.png)
 
