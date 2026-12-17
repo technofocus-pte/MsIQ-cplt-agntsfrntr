@@ -64,6 +64,22 @@ In this lab, you will:
 - Transform a manual hiring process into a **scalable, autonomous hiring
   operations platform**
 
+## Exercise 0: Prepare Environment
+
+1. Navigate to +++https://admin.powerplatform.microsoft.com/+++.
+2. Select **Manage** from left navigation.
+3. Select **+New**.
+   
+   ![](./media/pp3.png)
+   
+4. In the pop-up window, keep all the settings at their defaults except set **Add a Dataverse data store?** to yes. Select Next.
+   
+   ![](./media/pp4.png)
+   
+5. On the next page, under security group, click **+select** and from the list select **None**->Done. Select **Save**. And wait for 5 min.
+
+   ![](./media/pp5.png)
+
 
 ## Exercise 1: Import solution
 
@@ -78,16 +94,21 @@ In this exercise, you will import a pre-existing Solution.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z2.png)
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z3.png)
+2. Select the switch environment button and select the newly created environment.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z4.png)
+   ![](./media/pp0.png)
+   
+3.  Select three dots(...) and then select **Open classic experience**. Then select **Skip Feedback**
+   
+   ![](./media/pp1.png)
+   
+   ![](./media/pp2.png)
 
-
-1. Select the **...** in the left navigation and select **Solutions.**
+4. Select the **...** in the left navigation and select **Solutions.**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z5.png)
 
-1. Select **Import solution**. Click on **Browse** and select the **zip** file starting with **Operative** form **C:\LabFiles** and select **Open**.
+5. Select **Import solution**. Click on **Browse** and select the **zip** file starting with **Operative** form **C:\LabFiles** and select **Open**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image2.png)
 
@@ -95,25 +116,25 @@ In this exercise, you will import a pre-existing Solution.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z6.png)
   
-1. Once selected, select **Next** and then select **Import**.
+6. Once selected, select **Next** and then select **Import**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image5.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image6.png)
 
-1. This will take some time of around 3 to 5 minutes. On success, you will see a green notification bar with the following message when it's done: "Solution "Operative" imported successfully."
+7. This will take some time of around 3 to 5 minutes. On success, you will see a green notification bar with the following message when it's done: "Solution "Operative" imported successfully."
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image7.png)
 
-1. Once you see the "imported successfully" message, take a look at what you imported by selecting the display name of the solution (+++Operative+++) in the solutions list.
+8. Once you see the "imported successfully" message, take a look at what you imported by selecting the display name of the solution (+++Operative+++) in the solutions list.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image8.png)
 
-1. Review the solution and ensure that the following components are imported.
+9. Review the solution and ensure that the following components are imported.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z7.png)
 
-1. Select the **Publish all customizations** button at the top of the page.
+10. Select the **Publish all customizations** button at the top of the page.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/z8.png)
 
@@ -126,47 +147,47 @@ In this exercise, you will add sample data to some of the tables that you import
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a1.png)
 
-1. Select **Job Roles** in the left navigation. Select the **More** icon (three dots below each other) in the command bar and then select the **right arrow** next to **Import from Excel.**
+2. Select **Job Roles** in the left navigation. Select the **More** icon (three dots below each other) in the command bar and then select the **right arrow** next to **Import from Excel.**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image12.png)
 
-1. Select **Import from CSV**.
+3. Select **Import from CSV**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image13.png)
 
-1. Select the **Choose File** button, select the **job-roles.csv** file from **C:\LabFiles** and then select **Open**.
+4. Select the **Choose File** button, select the **job-roles.csv** file from **C:\LabFiles** and then select **Open**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a2.png)
 
-1. Select **Next.** Leave the next step as is and select **Review Mapping**
+5. Select **Next.** Leave the next step as is and select **Review Mapping**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a3.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image16.png)
 
-1. Make sure the mapping is correct and select **Finish Import**.
+6. Make sure the mapping is correct and select **Finish Import**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image17.png)
 
-1. Select **Done**. This can take a little while, but you can hit the **Refresh** button to see if the import has succeeded.
+7. Select **Done**. This can take a little while, but you can hit the **Refresh** button to see if the import has succeeded.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image18.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image19.png)
 
-1. Now, you will import the **Evaluation Criteria sample data**
+8. Now, you will import the **Evaluation Criteria sample data**
 
-1. Select **Evaluation Criteria** in the left navigation.
+9. Select **Evaluation Criteria** in the left navigation.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a4.png)
 
-1. Select **Import from CSV** like you did earlier. Select the **Choose File** button, select the **evaluation-criteria.csv** from **C:\LabFiles**.
+10. Select **Import from CSV** like you did earlier. Select the **Choose File** button, select the **evaluation-criteria.csv** from **C:\LabFiles**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image20.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a5.png)
 
-1. Select **Next**. Leave the next step as is and select **Review Mapping**
+11. Select **Next**. Leave the next step as is and select **Review Mapping**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a6.png)
 
@@ -176,28 +197,28 @@ In this exercise, you will add sample data to some of the tables that you import
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image23.png)
 
-1. Now we have to do a bit more work for the mapping. Select the **magnifying glass icon** next to the **Job Role** field.
+12. Now we have to do a bit more work for the mapping. Select the **magnifying glass icon** next to the **Job Role** field.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image24.png)
 
-1. Make sure **Job Title** is selected here, and if not - add it and select **OK**.
+13. Make sure **Job Title** is selected here, and if not - add it and select **OK**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image25.png)
 
-1. Make sure the rest of the mapping is correct too and select **Finish Import** and then select **Done**.
+14. Make sure the rest of the mapping is correct too and select **Finish Import** and then select **Done**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image26.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a7.png)
 
-1. This can take a little while, but you can hit the **Refresh** button to see if the import has succeeded.
+15. This can take a little while, but you can hit the **Refresh** button to see if the import has succeeded.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image27.png)
 
 
 ## Exercise 3 - Create the hiring agent
 
-Now you are done with the setup of the prerequisites, it's time for the actual work! Let's add our Hiring Agent first!
+Now you are done with the setup of the prerequisites; it's time for the actual work! Let's add our Hiring Agent first!
 
 1. From the Copilot Studio, select **Agents** from the left pane. Select **+ Create blank agent**. Enter the name as +++Hiring Agent+++ then select **Agent settings (Optional)**.
 
@@ -205,15 +226,15 @@ Now you are done with the setup of the prerequisites, it's time for the actual w
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a9.png)
 
-1. In the Agent settings, select the Solution as **Operative** and then select **Create**.
+2. In the Agent settings, select the Solution as **Operative** and then select **Create**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a10.png)
 
-1. Select **Edit** against the Details of the created agent.
+3. Select **Edit** against the Details of the created agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a11.png)
 
-1. Enter the Description as +++Central orchestrator for all hiring activities+++ and select **Save**.
+4. Enter the Description as +++Central orchestrator for all hiring activities+++ and select **Save**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a12.png)
 
@@ -246,11 +267,11 @@ The Application Intake Agent fits perfectly as a child agent because:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a13.png)
 
-1. Locate your **Operative** solution, select the **ellipsis (...)** next to it, and choose **Set preferred solution**. Select **Apply** in the dialogue box that pops up. This will ensure that all your work will be added to this solution.
+2. Locate your **Operative** solution, select the **ellipsis (...)** next to it, and choose **Set preferred solution**. Select **Apply** in the dialogue box that pops up. This will ensure that all your work will be added to this solution.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a14.png)
 
-1. Select **Apply** in the Set your preferred solution dialog box.
+3. Select **Apply** in the Set your preferred solution dialog box.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image34.png)
 
@@ -261,23 +282,23 @@ The Application Intake Agent fits perfectly as a child agent because:
 
 1. Navigate back to the Copilot Studio and open the **Hiring Agent**.
 
-1. Select **Edit** in the **Instructions** section of the **Overview** tab of the agent.
+2. Select **Edit** in the **Instructions** section of the **Overview** tab of the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image35.png)
 
-1. Copy and paste the following instructions in the instructions input area.
+3. Copy and paste the following instructions in the instructions input area.
 
     `You are the central orchestrator for the hiring process. You coordinate activities, provide summaries, and delegate work to specialized agents.`
 
-1. Select **Save**.
+4. Select **Save**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image36.png)
 
-1. Select the **Settings** button in the top right of the screen.
+5. Select the **Settings** button in the top right of the screen.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a16.png)
 
-1. Review the page and ensure the following settings are applied and then select **Save**.
+6. Review the page and ensure the following settings are applied and then select **Save**.
 
     - Use generative AI orchestration for your agent's responses
     - **Yes**
@@ -300,7 +321,7 @@ The Application Intake Agent fits perfectly as a child agent because:
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a20.png)
 
 
-1. Once the changes are saved, click the **X** in the upper right hand corner to close out of the settings menu
+7. Once the changes are saved, click the **X** in the upper right-hand corner to close out of the settings menu
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a21.png)
 
@@ -313,23 +334,23 @@ In this task, you will add a child agent to the Hiring agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image43.png)
 
-1. Select **New child agent**.
+2. Select **New child agent**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image44.png)
 
-1. **Name** your agent +++Application Intake Agent+++
+3. **Name** your agent +++Application Intake Agent+++
 
-1. Select **The agent chooses - Based on description** in the **When will this be used?** dropdown. These options are similar to the triggers that can be configured for topics.
+4. Select **The agent chooses - Based on description** in the **When will this be used?** dropdown. These options are similar to the triggers that can be configured for topics.
 
-1. Set the **Description** to be - `Processes incoming resumes and stores candidates in the system`
+5. Set the **Description** to be - `Processes incoming resumes and stores candidates in the system`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a22.png)
   
-1. Expand **Advanced**, and set the Priority to be +++10000+++. This will ensure that later the Interview Agent will be used to answer general questions before this one. A condition could be set here as well such as ensuring that there is at least one attachment.
+6. Expand **Advanced**, and set the Priority to be +++10000+++. This will ensure that later the Interview Agent will be used to answer general questions before this one. A condition could be set here as well such as ensuring that there is at least one attachment.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a23.png)
 
-1. Ensure that the toggle **Web Search** is set to **Disabled**. This is because we only want to use information provided by the parent agent. Select **Save**
+7. Ensure that the toggle **Web Search** is set to **Disabled**. This is because we only want to use information provided by the parent agent. Select **Save**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a24.png)
 
@@ -344,11 +365,11 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     >[!Alert] This isn't the Tools tab of the parent agent, but can be found if you scroll down underneath the child agent instructions.
 
-1. Select **+ Add**.
+2. Select **+ Add**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a25.png)
   
-1. Select **Agent flow**.
+3. Select **Agent flow**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a26.png)
 
@@ -356,11 +377,11 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p1.png)
 
-1. Select the **When an agent calls the flow** node, and select **+ Add an input**
+4. Select the **When an agent calls the flow** node, and select **+ Add an input**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image52.png)
 
-1. Add **inputs**. Select the appropriate input type as shown in the table and be sure to add both the name and the description. It's important to include the description because it will help the agent know what to fill in the input.
+5. Add **inputs**. Select the appropriate input type as shown in the table and be sure to add both the name and the description. It's important to include the description because it will help the agent know what to fill in the input.
 
     | Type | Name | Description |
     |----------|----------|----------|
@@ -370,7 +391,7 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image53.png)
 
-1. Select the **+ icon** below the when an agent calls the flow node and search for +++Dataverse add+++, then select the **Add a new row** action in the **Microsoft Dataverse** section.
+6. Select the **+ icon** below the when an agent calls the flow node and search for +++Dataverse add+++, then select the **Add a new row** action in the **Microsoft Dataverse** section.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image54.png)
 
@@ -386,15 +407,15 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image58.png)
 
-1. Name the node `Create Resume`, by selecting the 3 dot and select **Rename**.
+7. Name the node `Create Resume`, by selecting the 3 dot and select **Rename**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image59.png)
 
-1. Set the **Table name** to **Resumes**, then select **Show all**, to show all the parameters.
+8. Set the **Table name** to **Resumes**, then select **Show all**, to show all the parameters.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image60.png)
 
-1. Set the following **properties**:
+9. Set the following **properties**:
 
     | Property | How to Set | 	Details / Expression |
     |----------|----------|----------|
@@ -409,19 +430,19 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image63.png)
 
-1. Select the **+ icon** below the Create Resume node, search for +++Dataverse upload+++ and select the **Upload a file or an image** action.
+10. Select the **+ icon** below the Create Resume node, search for +++Dataverse upload+++ and select the **Upload a file or an image** action.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a28.png)
 
-1. Select your current username.
+11. Select your current username.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p3.png)
 
-1. Name the node to +++Upload Resume File+++.
+12. Name the node to +++Upload Resume File+++.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image65.png)
 
-1. Set the following **properties**:
+13. Set the following **properties**:
 
     | Property | How to Set | Details |
     |----------|----------|----------|
@@ -433,7 +454,7 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image66.png)
 
-1. Select the **Respond to the agent node**, and then select **+ Add an output**. Create an output with the properties defined in the table below.
+14. Select the **Respond to the agent node**, and then select **+ Add an output**. Create an output with the properties defined in the table below.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image67.png)
 
@@ -446,11 +467,11 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image68.png)
 
-1. Select **Save draft** on the top right
+15. Select **Save draft** on the top right
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image69.png)
 
-1. Select the **Overview** tab, Select **Edit** on the **Details** panel. Fill in the name and description as shown below and select **Save**
+16. Select the **Overview** tab, Select **Edit** on the **Details** panel. Fill in the name and description as shown below and select **Save**
 
     - **Flow name**: +++Resume Upload+++
     - **Description**: +++Uploads a Resume when instructed+++
@@ -458,13 +479,13 @@ We're using **Agent Flow tools** rather than Topics for the *Upload Resume* step
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image70.png)
 
 
-1. From the **Connection references** select **Manage**. Then from the dropdown select the **current user** as the connection of Microsoft Dataverse. Select **Save**.
+17. From the **Connection references** select **Manage**. Then from the dropdown select the **current user** as the connection of Microsoft Dataverse. Select **Save**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a1b1.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a2b2.png)
 
-1. Select the **Designer** tab again and select **Publish**.
+18. Select the **Designer** tab again and select **Publish**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image71.png)
 
@@ -477,7 +498,7 @@ Now you'll connect the published flow to your Application Intake Agent.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a29.png)
 
-1. Select **Flow** filter and select the **Resume Upload** flow.
+2. Select **Flow** filter and select the **Resume Upload** flow.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a30.png)
 
@@ -487,11 +508,11 @@ Now you'll connect the published flow to your Application Intake Agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p2.png)
 
-1. Select **Add and configure**.
+3. Select **Add and configure**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image74.png)
 
-1. Set the following parameters for the **description** and **when the tool should be used**.
+4. Set the following parameters for the **description** and **when the tool should be used**.
 
     **Description** - `Uploads a Resume when instructed. STRICT RULE: Only call this tool when referenced in the form "Resume Upload" and there are Attachments`
 
@@ -501,7 +522,7 @@ Now you'll connect the published flow to your Application Intake Agent.
 
     >[!Note] This description tells the agent when it should call this tool. Notice the use of "strict rule" in the description. This gives a way to provide additional guardrails on when the tool should be used, in this case, only if there are attachments and the context of the conversation is a resume upload. Choosing when this tool can be used is important as well. Since we are building a multi-agent system and we have a child agent, we want to be sure this tool is ONLY called in the child agent, not the main agent. Setting tha value to "only when referenced by topics or agents" ensure this.
 
-1. Scroll down to the inputs section and select **Add Input** to add the following inputs:
+5. Scroll down to the inputs section and select **Add Input** to add the following inputs:
 
     Inputs → Add Input - +++contentBytes+++
 
@@ -509,11 +530,11 @@ Now you'll connect the published flow to your Application Intake Agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a32.png)
 
-1. Now we need to set the properties of the inputs. We'll start with the **contentBytes** input which will store the actual resume file. Enable **Custom**. Now, in the **Value** property, select the **three dots (...)**.
+6. Now we need to set the properties of the inputs. We'll start with the **contentBytes** input which will store the actual resume file. Enable **Custom**. Now, in the **Value** property, select the **three dots (...)**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a33.png)
 
-1. Select the **Formula** tab. Paste in the following formula which extracts the file from the chat and click the **Insert** button.
+7. Select the **Formula** tab. Paste in the following formula which extracts the file from the chat and click the **Insert** button.
 
     `First(System.Activity.Attachments).Content`
 
@@ -521,19 +542,19 @@ Now you'll connect the published flow to your Application Intake Agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a35.png)
 
-1. Now we'll configure the **name** input which will store the name of the resume file. This will be hard coded as well so select the **Custom** option.
+8. Now we'll configure the **name** input which will store the name of the resume file. This will be hard coded as well so select the **Custom** option.
 
-1. Select the **three dots (...)** in the **Value** column and paste in the following formula which extracts the file name from the chat and click the **Insert** button.
+9. Select the **three dots (...)** in the **Value** column and paste in the following formula which extracts the file name from the chat and click the **Insert** button.
   
     `First(System.Activity.Attachments).Name`
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a36.png)
 
-1. Now we'll configure the **Message** input. We want to fill this one dynamically with AI so we'll leave the **Fill with AI** as-is. Select the **Additional details** button, so we can fill out additional details for how this should be filled.
+10. Now we'll configure the **Message** input. We want to fill this one dynamically with AI so we'll leave the **Fill with AI** as-is. Select the **Additional details** button, so we can fill out additional details for how this should be filled.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a37.png)
 
-1. Enter the following in the +++Description+++ field for the input. Then select **Advanced**.
+11. Enter the following in the +++Description+++ field for the input. Then select **Advanced**.
 
     ```
     Extract a cover letter style message from the context. Be sure to
@@ -546,27 +567,27 @@ Now you'll connect the published flow to your Application Intake Agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a38.png)
 
-1. Expand out the **Advanced** section to configure some additional properties for this input. In the **How many reprompts** section, select **Don't repeat**
+12. Expand out the **Advanced** section to configure some additional properties for this input. In the **How many reprompts** section, select **Don't repeat**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a39.png)
 
     >[!Note] This setting helps you customize your user experience so the agent doesn't ask the same question multiple times if it can't identify the data it needs.
 
-1. Scroll down to the **No valid entity found** section. Select the **Set variable to value** option in the **Action if no entity found** dropdown. Type +++Resume upload+++ in the **Default entity value** input.
+13. Scroll down to the **No valid entity found** section. Select the **Set variable to value** option in the **Action if no entity found** dropdown. Type +++Resume upload+++ in the **Default entity value** input.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a40.png)
 
     >[!Note] This setting lets us hard code a backup value if the agent is unable to dynamically fill this message input.
 
-1. We'll fill the **UserEmail** input by selecting the **Custom** option and select the **three dots (...)** in the **Value** column.
+14. We'll fill the **UserEmail** input by selecting the **Custom** option and select the **three dots (...)** in the **Value** column.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a41.png)
 
-1. Select the **System** tab and search for **User**. Select the **User.Email** variable to get the email of the person using the agent
+15. Select the **System** tab and search for **User**. Select the **User.Email** variable to get the email of the person using the agent
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a42.png)
 
-1. Select **Save**
+16. Select **Save**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a43.png)
 
@@ -579,10 +600,10 @@ In this task, you will define the agent instructions for the Application Intake 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a44.png)
   
-1. In the **Instructions** field, paste the following clear guidance for your child agent.
+2. In the **Instructions** field, paste the following clear guidance for your child agent.
   
     ```
-    You are tasked with managing incoming Resumes, Candidate information, and creating Job Applications.  
+    You are tasked with managing incoming Resumes, Candidate information and creating Job Applications.  
     Only use tools if the step exactly matches the defined process. Otherwise, indicate you cannot help.  
 
     Process for Resume Upload via Chat  
@@ -597,7 +618,7 @@ In this task, you will define the agent instructions for the Application Intake 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image88.png)
 
-1. Where the instructions include a forward slash (/), select the text following the / and select the resolved name. Do this for,
+3. Where the instructions include a forward slash (/), select the text following the / and select the resolved name. Do this for,
 
     - System.Activity.Attachments (Variable)
     - Resume Upload (Tool)
@@ -609,11 +630,11 @@ In this task, you will define the agent instructions for the Application Intake 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image90.png)
 
 
-1. The instructions should now look like this.
+4. The instructions should now look like this.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image91.png)
 
-1. Select **Save.**
+5. Select **Save.**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image92.png)
 
@@ -626,29 +647,29 @@ Now let's verify that our agent is working correctly by calling our child agent 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a45.png)
   
-1. Select the Attachement icon, select the resume - AVERY EXAMPLE.pdf from **C:\LabFiles** and click **Open**.
+2. Select the Attachement icon, select the resume - AVERY EXAMPLE.pdf from **C:\LabFiles** and click **Open**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a46.png)
 
-1. Give the message +++Process this resume+++ and hit **send**.
+3. Give the message +++Process this resume+++ and hit **send**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a47.png)
 
-1. The agent should then give a message similar to **The resume for Avery Example has been successfully uploaded.**
+4. The agent should then give a message similar to **The resume for Avery Example has been successfully uploaded.**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p4.png)
 
-1. In the **Activity map**, you should see the **Application Intake Agent** handling the resume upload.
+5. In the **Activity map**, you should see the **Application Intake Agent** handling the resume upload.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a49.png)
 
-1. If the app is not open already, navigate to `make.powerapps.com`. Ensure the your current username is selected as environment in the top right Environment Picker. Select **Apps** → Hiring Hub → ellipsis(...) menu → **Play**
+6. If the app is not open already, navigate to `make.powerapps.com`. Ensure your current username is selected as environment in the top right Environment Picker. Select **Apps** → Hiring Hub → ellipsis(...) menu → **Play**
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a50.png)
 
     >[!Note] If the play button is greyed out it means you have not published your solution. Select **Solutions** → **Publish all customizations**.
 
-1. In the Power Apps - Hiring Hub app, navigate to **Resumes**, and check that the resume file is uploaded and the cover letter is set accordingly.
+7. In the Power Apps - Hiring Hub app, navigate to **Resumes**, and check that the resume file is uploaded and the cover letter is set accordingly.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p5.png)
 
@@ -679,22 +700,22 @@ Now let's create our connected agent for interview preparation and add it to you
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a51.png)
 
-1. Enter agent name as +++Interview Agent+++ and expand **Agent settings(Optional)** option. Then select the **Solution** as **Operative** and select **Create**.
+2. Enter agent name as +++Interview Agent+++ and expand **Agent settings(Optional)** option. Then select the **Solution** as **Operative** and select **Create**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a52.png)
 
-1. Select **Edit** against the Details.
+3. Select **Edit** against the Details.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a53.png)
 
-1. Provide the below details and select **Save**.
+4. Provide the below details and select **Save**.
 
     - **Description**: +++Assists with the interview process.+++
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a54.png)
 
 
-1. Select **Edit** against **Instructions**, enter the below instruction and select **Save**.
+5. Select **Edit** against **Instructions**, enter the below instruction and select **Save**.
   
     ```
     You are the Interview Agent. You help interviewers and hiring managers prepare for interviews. You never contact candidates. 
@@ -727,7 +748,7 @@ Now let's create our connected agent for interview preparation and add it to you
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image104.png)
 
-1. Ensure that **Web Search** is **Disabled.**
+6. Ensure that **Web Search** is **Disabled.**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a55.png)
 
@@ -740,21 +761,21 @@ In this task, you will configure the access to data and then publish the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a56.png)
 
-1. Select **Dataverse**
+2. Select **Dataverse**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a57.png)
 
-1. In the **Search box**, type +++ppa\_+++. This is the prefix for the tables you imported previously in earlier lab.
+3. In the **Search box**, type +++ppa\_+++. This is the prefix for the tables you imported previously in earlier lab.
 
-1. **Select** all 5 tables (Candidate, Evaluation Criteria, Job Application, Job Role, Resume). Select **Add to agent**
+4. **Select** all 5 tables (Candidate, Evaluation Criteria, Job Application, Job Role, Resume). Select **Add to agent**
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image108.png)
 
-1. Select the **Settings** button in the upper right hand corner
+5. Select the **Settings** button in the upper right hand corner
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a58.png)
 
-1. Ensure that the following settings are configured.
+6. Ensure that the following settings are configured.
 
     - **Let other agents connect to and use this one:** On
     - **Allow ungrounded responses**: Off
@@ -768,15 +789,15 @@ In this task, you will configure the access to data and then publish the agent.
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a61.png)
 
 
-1. Select **Save** and select the **X** in the upper right hand corner to close out of the settings menu.
+7. Select **Save** and select the **X** in the upper right hand corner to close out of the settings menu.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a62.png)
 
-1. Select **Publish**.
+8. Select **Publish**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a63.png)
   
-1. Select **Publish** in the confirmation dialog and wait for the publishing to complete.
+9. Select **Publish** in the confirmation dialog and wait for the publishing to complete.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image115.png)
 
@@ -789,20 +810,20 @@ In this task, you will connect the Interview Prep agent to your Hiring agent to 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image116.png)
 
-1. Select the **Interview Agent**.
+2. Select the **Interview Agent**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image117.png)
 
     >[!Note] If the Interview Agent is greyed out and not selectable then that means it did not Publish. Go back to the Interview Agent and publish it first.
 
-1. Set the **Description** to be: +++Assists with the interview process and provides information about Resumes, Candidates, Job Roles, and Evaluation Criteria.+++
-1. Notice that the Pass conversation history to this agent is checked. This allows the parent agent to provide full context to the connected agent.
+3. Set the **Description** to be: +++Assists with the interview process and provides information about Resumes, Candidates, Job Roles, and Evaluation Criteria.+++
+4. Notice that the Pass conversation history to this agent is checked. This allows the parent agent to provide full context to the connected agent.
 
-1. Select **Add and configure**.
+5. Select **Add and configure**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image118.png)
 
-1. Ensure that you see both the **Application Intake Agent**, and the **Interview Agent**. Notice how one is a child and the other is a connected agent.
+6. Ensure that you see both the **Application Intake Agent**, and the **Interview Agent**. Notice how one is a child and the other is a connected agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image119.png)
 
@@ -813,13 +834,13 @@ In this task, you will connect the Interview Prep agent to your Hiring agent to 
 
 1. **Toggle** the test panel open by selecting **Test**.
 
-1. **Upload** one of the test resumes (AVERY EXAMPLE or TAYLOR TESTPERSON pdf), and enter the following description which tell the parent agent what it can delegate to the connected agent: +++Upload and process this resume. Then generate interview questions for the Power Platform Developer role using the candidate's resume and the evaluation criteria.+++
+2. **Upload** one of the test resumes (AVERY EXAMPLE or TAYLOR TESTPERSON pdf), and enter the following description which tell the parent agent what it can delegate to the connected agent: +++Upload and process this resume. Then generate interview questions for the Power Platform Developer role using the candidate's resume and the evaluation criteria.+++
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a64.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a22a.png)
 
-1. Notice how the Hiring Agent delegated the upload to the child agent, and then asked the Interview Agent to provide interview questions for the candidate.
+3. Notice how the Hiring Agent delegated the upload to the child agent, and then asked the Interview Agent to provide interview questions for the candidate.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/a23a.png)
 
@@ -838,15 +859,15 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p6.png)
 
-1. A list of triggers will appear. Select **When a new email arrives (V3)** and select **Next**.
+2. A list of triggers will appear. Select **When a new email arrives (V3)** and select **Next**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p7.png)
 
-1. Select **Continue** in the next screen.
+3. Select **Continue** in the next screen.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image125.png)
 
-1. We'll now see the **Trigger name** and the **Sign in** connection references for the apps listed. Rename the trigger name to the following:
+4. We'll now see the **Trigger name** and the **Sign in** connection references for the apps listed. Rename the trigger name to the following:
 
     `When a new email arrives from an applicant`
 
@@ -854,7 +875,7 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image126.png)
 
-1. The final step is to set the input properties of the trigger. Update the following properties to the following,
+5. The final step is to set the input properties of the trigger. Update the following properties to the following,
 
     | Property | How to Set | Details |
     |----------|----------|----------|
@@ -862,19 +883,19 @@ Event triggers let an agent act on its own when something happens in another sys
     | Subject Filter (Optional)  | Type/Enter with keyboard  | +++Application+++  |
     | Only with Attachments (Optional) | Dropdown  | Yes |
 
-1. Select **Create trigger**.
+6. Select **Create trigger**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image127.png)
 
-1. Once created, a confirmation message will appear that the trigger has been added to the agent. Select **Close** and the trigger will be listed in the **Triggers** section.
+7. Once created, a confirmation message will appear that the trigger has been added to the agent. Select **Close** and the trigger will be listed in the **Triggers** section.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image128.png)
 
-1. We're now going to update the event trigger to add some more automation capabilities. Select the **ellipsis (...)** by the trigger and select **Edit in Power Automate**.
+8. We're now going to update the event trigger to add some more automation capabilities. Select the **ellipsis (...)** by the trigger and select **Edit in Power Automate**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p8.png)
 
-1. The trigger will then load as a flow in the Power Automate maker portal. It will open to the flow designer where we can add further logic and actions for more automation. The trigger will appear at the top, followed by **Sends a prompt to the specified copilot for processing** as the last action in the flow.
+9. The trigger will then load as a flow in the Power Automate maker portal. It will open to the flow designer where we can add further logic and actions for more automation. The trigger will appear at the top, followed by **Sends a prompt to the specified copilot for processing** as the last action in the flow.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image130.png)
 
@@ -882,7 +903,7 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image131.png)
 
-1. By default, the **When a new email arrives** trigger in Power Automate may process multiple emails together if several arrive at once, running the flow only once for the batch.
+10. By default, the **When a new email arrives** trigger in Power Automate may process multiple emails together if several arrive at once, running the flow only once for the batch.
 
     To ensure the flow runs separately for each email, select the When a new email arrives node, select **Settings**.
 
@@ -892,23 +913,23 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image132.png)
 
-1. Let's next add some logic to check the file type of the attachment, we only want to upload .PDF file attachments and not images (these could come from email signatures). Select the **+** icon below the trigger and select **Control** under the **Built in tools** section.
+11. Let's next add some logic to check the file type of the attachment, we only want to upload .PDF file attachments and not images (these could come from email signatures). Select the **+** icon below the trigger and select **Control** under the **Built in tools** section.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p9.png)
 
-1. Select the **Condition** action.
+12. Select the **Condition** action.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image134.png)
 
-1. Now we will configure the condition to check if the file attachment's type is .PDF. In the **Choose a value** field on the left, select the **lightning bolt icon**.
+13. Now we will configure the condition to check if the file attachment's type is .PDF. In the **Choose a value** field on the left, select the **lightning bolt icon**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image135.png)
 
-1. In the **Search** field type +++content type+++ and select the **Attachments Content-Type** parameter from the trigger
+14. In the **Search** field type +++content type+++ and select the **Attachments Content-Type** parameter from the trigger
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image136.png)
 
-1. Let's pause here for a moment, you probably noticed that the **For each** action automatically appeared.
+15. Let's pause here for a moment, you probably noticed that the **For each** action automatically appeared.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image137.png)
 
@@ -916,13 +937,13 @@ Event triggers let an agent act on its own when something happens in another sys
 
     Underneath the hood, it's an array and that's why the For each action was automatically added when we selected the **Attachments Content-Type** parameter in the **Condition** action.
 
-1. Next, in the other **Choose a value** field to the right in the **Condition** block, type +++application/pdf+++
+16. Next, in the other **Choose a value** field to the right in the **Condition** block, type +++application/pdf+++
 
     This will ensure that for each file attachment, it will check the file extension format is .PDF.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image138.png)
 
-1. Now we'll configure the **True** path to extract the file from the email and upload it into the **Resume** Dataverse table.
+17. Now we'll configure the **True** path to extract the file from the email and upload it into the **Resume** Dataverse table.
 
     Add a new action below in the **True** path and search for html to text. Search for and select the +++Html to text+++ action.
 
@@ -930,37 +951,37 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p10.png)
 
-1. Next, we need to create a new connection reference for the **Html to text** action by selecting **Create new**.
+18. Next, we need to create a new connection reference for the **Html to text** action by selecting **Create new**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image140.png)
 
-1. The action can now be configured. Let's add the **Body** parameter from the trigger. In the **Content** field, select the **lightning bolt icon** or **fx icon** to the right.
+19. The action can now be configured. Let's add the **Body** parameter from the trigger. In the **Content** field, select the **lightning bolt icon** or **fx icon** to the right.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image141.png)
 
-1. In the **Dynamic content** tab, search for +++body+++ and select the **Body** parameter, followed by selecting **Add**.
+20. In the **Dynamic content** tab, search for +++body+++ and select the **Body** parameter, followed by selecting **Add**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image142.png)
 
-1. We've completed configuring this action so let's exit from the action by selecting the two angle brackets («) pointing to the left to collapse the panel.
+21. We've completed configuring this action so let's exit from the action by selecting the two angle brackets («) pointing to the left to collapse the panel.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image143.png)
 
-1. We'll add a new action by selecting the **+ icon** underneath the **Html to text** action which will load the panel to add actions. Search for **Dataverse add**.Select the **Add a new row** action.
+22. We'll add a new action by selecting the **+ icon** underneath the **Html to text** action which will load the panel to add actions. Search for **Dataverse add**.Select the **Add a new row** action.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p11.png)
 
-1. Rename the action by pasting +++Add a new Resume row+++ as the name in the upper left-hand corner of the properties panel,
+23. Rename the action by pasting +++Add a new Resume row+++ as the name in the upper left-hand corner of the properties panel,
 
     For the **Table name** parameter, search for +++res+++ and select the **Resumes** table.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image145.png)
 
-1. Select the **Resume Title** field next and select the **fx icon** to the right.
+24. Select the **Resume Title** field next and select the **fx icon** to the right.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image146.png)
 
-1. In the **Function tab**, enter the following expression that uses the item() function.
+25. In the **Function tab**, enter the following expression that uses the item() function.
 
     `item()?['name']`
 
@@ -978,11 +999,11 @@ Event triggers let an agent act on its own when something happens in another sys
     >- It's most often used inside actions like **Apply to each** (or **For
     each**), **Select**, or **Filter array**.
 
-1. We still need to configure several more parameters, select **Show all**.
+26. We still need to configure several more parameters, select **Show all**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image148.png)
 
-1. In the **Cover Letter** field, select the **fx icon** to the right.
+27. In the **Cover Letter** field, select the **fx icon** to the right.
 
     In the **Function tab**, enter the following expression.
 
@@ -992,15 +1013,15 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image149.png)
 
-1. The expression will now be added to the **Cover Letter** field.
+28. The expression will now be added to the **Cover Letter** field.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image150.png)
 
-1. For the **Source Email Address** field, select the **lightning bolt icon** and select the **From** parameter from the trigger as this contains the email address value.
+29. For the **Source Email Address** field, select the **lightning bolt icon** and select the **From** parameter from the trigger as this contains the email address value.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image151.png)
 
-1. For the **Upload Date** field, select the **fx icon** to the right. In the **Function tab**, enter, +++utcNow()+++ and select **Add**.
+30. For the **Upload Date** field, select the **fx icon** to the right. In the **Function tab**, enter, +++utcNow()+++ and select **Add**.
 
     >[!Note] **What is the utcNow() function?**
     >
@@ -1009,19 +1030,19 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image152.png)
 
-1. We've now completed configuring the **Add a new Resume row** action so let's exit from the panel by collapsing it.
+31. We've now completed configuring the **Add a new Resume row** action so let's exit from the panel by collapsing it.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image153.png)
 
-1. We'll add a new action by selecting the **+ icon** underneath the **Add a new Resume row** action which will load the panel to add actions. Search for +++Dataverse Upload+++. Select the **Upload a file or an image** action.
+32. We'll add a new action by selecting the **+ icon** underneath the **Add a new Resume row** action which will load the panel to add actions. Search for +++Dataverse Upload+++. Select the **Upload a file or an image** action.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image154.png)
 
-1. Rename the action by pasting +++Upload Resume File+++ as the name.
+33. Rename the action by pasting +++Upload Resume File+++ as the name.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image155.png)
 
-1. Select the **Content name** field (remove the Untitled message if that is already available) next and select the **fx icon** to the right.
+34. Select the **Content name** field (remove the Untitled message if that is already available) next and select the **fx icon** to the right.
 
     In the Function tab, enter the following expression that uses the item () function. This gets the name property of the current item (the attachment file).
 
@@ -1029,21 +1050,21 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image156.png)
 
-1. For the **Table name** parameter, search for +++resumes+++ and select the **Resumes** table.
+35. For the **Table name** parameter, search for +++resumes+++ and select the **Resumes** table.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image157.png)
 
-1. Select the **Row ID** field next and select the **lightning bolt icon** to the right.
+36. Select the **Row ID** field next and select the **lightning bolt icon** to the right.
 
     Search for +++ID+++ and select the **Resume** parameter from the **Add a new row** Dataverse action as this contains the ID value of the row to upload the PDF file to.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image158.png)
 
-1. Select the **Column name** field and select the **Resume PDF** option.
+37. Select the **Column name** field and select the **Resume PDF** option.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image159.png)
 
-1. Select the **Content** field and select the **fx icon** to the right.
+38. Select the **Content** field and select the **fx icon** to the right.
 
     In the Function tab, enter the following expression that uses the item () function. This gets the contentBytes property of the current item (the attachment file). contentBytes refers to the raw binary data of a file or attachment, encoded as a Base64 string.
 
@@ -1051,67 +1072,67 @@ Event triggers let an agent act on its own when something happens in another sys
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image160.png)
 
-1. We've completed configuring this action so let's exit from the action by selecting the two angle brackets («) pointing to the left to collapse the panel.
+39. We've completed configuring this action so let's exit from the action by selecting the two angle brackets («) pointing to the left to collapse the panel.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image161.png)
 
-1. Next, select the **Sends a prompt to the specified copilot for processing**, then drag and drop this action to be below the **Upload Resume File** action in the **True** path of the condition.
+40. Next, select the **Sends a prompt to the specified copilot for processing**, then drag and drop this action to be below the **Upload Resume File** action in the **True** path of the condition.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image162.png)
 
-1. Select the **Sends a prompt to the specified copilot for processing** to configure it.
+41. Select the **Sends a prompt to the specified copilot for processing** to configure it.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image163.png)
 
-1. In the **Body/message** field, select all of the field content and clear/delete it.
+42. In the **Body/message** field, select all of the field content and clear/delete it.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image164.png)
 
-1. Copy and paste the following text into the **Body/message** field and highlight the **RESUME ID PLACEHOLDER** and select the **lightning** icon.
+43. Copy and paste the following text into the **Body/message** field and highlight the **RESUME ID PLACEHOLDER** and select the **lightning** icon.
   
     `Send [ResumeId (text)] = "RESUME ID PLACEHOLDER" and [ResumeTitle (text_1)] = "RESUME TITLE PLACEHOLDER" and [ResumeNumber (text_2)]= "RESUME NUMBER PLACEHOLDER" to the Tool "Notify Teams Applicant channel" in the child agent "Application Intake Agent"`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image165.png)
 
-1. Search for +++resume+++ and select the **Resume** parameter from the **Add a new row** *Dataverse* action as this contains the ID value of the Resume row created.
+44. Search for +++resume+++ and select the **Resume** parameter from the **Add a new row** *Dataverse* action as this contains the ID value of the Resume row created.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image166.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2014/media/ap12.png)
 
-1. Highlight the **RESUME TITLE PLACEHOLDER**. Select the **lightning bolt icon** to the right.
+45. Highlight the **RESUME TITLE PLACEHOLDER**. Select the **lightning bolt icon** to the right.
 
     Search for +++title+++ and select the **Resume Title** parameter from the **Add a new row Dataverse** action as this contains the resume title value of the Resume row created.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image167.png)
 
-1. Highlight the **RESUME NUMBER PLACEHOLDER**. Select the **lightning bolt icon** to the right.
+46. Highlight the **RESUME NUMBER PLACEHOLDER**. Select the **lightning bolt icon** to the right.
 
     Search for +++resume number+++ and select the **Resume Number** parameter from the **Add a new row Dataverse** action as this contains the Resume Number value of the Resume row created.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image168.png)
 
-1. We've completed configuring this action and our agent flow. Now let's save our event trigger flow by selecting **Save**.
+47. We've completed configuring this action and our agent flow. Now let's save our event trigger flow by selecting **Save**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image169.png)
 
-1. We now need to edit the details of the agent flow, select **Back** once saved.
+48. We now need to edit the details of the agent flow, select **Back** once saved.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image170.png)
 
-1. Select **Edit** in the **Details** section and update the **Plan** to the **Copilot Studio** option. Select **Save**.
+49. Select **Edit** in the **Details** section and update the **Plan** to the **Copilot Studio** option. Select **Save**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image171.png)
 
-1. A modal will appear to ask you to confirm to switch to Copilot Studio plan. Select **Confirm**.
+50. A modal will appear to ask you to confirm to switch to Copilot Studio plan. Select **Confirm**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image172.png)
 
-1. The plan is now updated to **Copilot Studio**. Select **Edit** as we need to publish the event trigger flow for our agent.
+51. The plan is now updated to **Copilot Studio**. Select **Edit** as we need to publish the event trigger flow for our agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image173.png)
 
-1. Select **Publish**.
+52. Select **Publish**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image174.png)
 
@@ -1132,11 +1153,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
 1. Login to +++https://teams.microsoft.com+++
 
-1. Select the **New items drop down** and select **New team**.
+2. Select the **New items drop down** and select **New team**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p13.png)
 
-1. Provide the below details and select Create.
+3. Provide the below details and select Create.
 
     - Team name - +++HR Team+++
     - First channel name - +++Applicants+++
@@ -1144,11 +1165,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image177.png)
 
 
-1. Select Skip in the next screen.
+4. Select Skip in the next screen.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image178.png)
 
-1. You have now created the new Team and Channel.
+5. You have now created the new Team and Channel.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p14.png)
 
@@ -1159,11 +1180,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image180.png)
 
-1. Scroll down to **Tools** and select **+ Add**.
+2. Scroll down to **Tools** and select **+ Add**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p15.png)
 
-1. Select **Agent flow**.
+3. Select **Agent flow**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image183.png)
 
@@ -1173,19 +1194,19 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p16.png)
 
-1. The **agent flow designer** will next load. In the **When an agent calls the flow** trigger, select **+ Add an input**.
+4. The **agent flow designer** will next load. In the **When an agent calls the flow** trigger, select **+ Add an input**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image184.png)
 
-1. Select **Text** as the type of user input.
+5. Select **Text** as the type of user input.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image185.png)
 
-1. In the input text field, enter +++ResumeId+++ as the input parameter name.
+6. In the input text field, enter +++ResumeId+++ as the input parameter name.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image186.png)
 
-1. Repeat the same steps for the below parameters.
+7. Repeat the same steps for the below parameters.
 
     Text - +++ResumeTitle+++
 
@@ -1195,25 +1216,25 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image188.png)
 
-1. Now, you are going to add an adaptive card in the agent flow. We're now going to add another action to our agent flow that will post an adaptive card to a Teams channel.
+8. Now, you are going to add an adaptive card in the agent flow. We're now going to add another action to our agent flow that will post an adaptive card to a Teams channel.
 
     Select the **+ icon** below the trigger.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image189.png)
 
-1. Search for +++Microsoft Teams post+++ and select the **Post card in a chat or channel** action.
+9. Search for +++Microsoft Teams post+++ and select the **Post card in a chat or channel** action.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image190.png)
 
-1. A connection reference to Microsoft Teams needs to be created with your signed in user account. Select **Sign in**.
+10. A connection reference to Microsoft Teams needs to be created with your signed in user account. Select **Sign in**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image191.png)
 
-1. Select your user account and then select **Allow access**.
+11. Select your user account and then select **Allow access**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image192.png)
 
-1. Configure according to the following input parameters:
+12. Configure according to the following input parameters:
 
     | Parameter | How to Set | Details |
     |----------|----------|----------|
@@ -1224,11 +1245,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image193.png)
 
-1. Next, we'll configure the **Adaptive Card** field. Select the **Adaptive Card** field.
+13. Next, we'll configure the **Adaptive Card** field. Select the **Adaptive Card** field.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image194.png)
 
-1. Copy the below code and paste it into the Adaptive Card field.
+14. Copy the below code and paste it into the Adaptive Card field.
 
     >[!Alert] Please paste this into a notepad prior to the Adaptive Card Field.
   
@@ -1485,17 +1506,17 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image195.png)
 
-1. We will now replace existing values in the JSON payload with actual values or dynamic content.
+15. We will now replace existing values in the JSON payload with actual values or dynamic content.
 
     First, let's update the **URL** for the **url property** within the **selectAction** property. This URL will be replaced with the URL of the **Resumes** system view in the **Hiring** Hub model-driven app. This will allow the Recruiter to select the action and be directed to the Resumes system view in the model-driven app. Highlight the **current URL** value and delete it.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image196.png)
 
-1. In the **Hiring Hub** model-driven app, navigate to the **Resumes** system view using the left hand side menu and copy the URL. Then **navigate back** to the **agent flow**, and **paste** the **copied URL** into the **url** property of the within the selectAction property.
+16. In the **Hiring Hub** model-driven app, navigate to the **Resumes** system view using the left hand side menu and copy the URL. Then **navigate back** to the **agent flow**, and **paste** the **copied URL** into the **url** property of the within the selectAction property.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image197.png)
 
-1. You should see the following where highlighted in Yellow is your environment details of the **Hiring Hub** model-driven app.
+17. You should see the following where highlighted in Yellow is your environment details of the **Hiring Hub** model-driven app.
 
     | Parameter | Value | Explanation |
     |----------|----------|----------|
@@ -1505,51 +1526,51 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image198.png)
 
-1. Next, we'll add dynamic content values for several properties. Let's start with the text that will display the Resume Number reference of the row that was created by the event trigger autonomously.
+18. Next, we'll add dynamic content values for several properties. Let's start with the text that will display the Resume Number reference of the row that was created by the event trigger autonomously.
 
     Select the **panel** icon to load the action panel.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image199.png)
 
-1. Scroll down to the line where you see the text property for RESUME NUMBER PLACEHOLDER. Highlight the placeholder value and delete it.
+19. Scroll down to the line where you see the text property for RESUME NUMBER PLACEHOLDER. Highlight the placeholder value and delete it.
 
     ![Delete placeholder](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image200.png)
 
-1. Click in-between the double quotation marks and select the **lightning bolt icon** from the right.
+20. Click in-between the double quotation marks and select the **lightning bolt icon** from the right.
 
     >[!Note] Make sure that the Adaptive card code block is docked to the left pane of your screen.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image201.png)
 
-1. In the **Dynamic Content** tab select the **ResumeNumber** parameter.
+21. In the **Dynamic Content** tab select the **ResumeNumber** parameter.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image202.png)
 
-1. The **ResumeNumber** parameter will now be added as dynamic content to the text property.
+22. The **ResumeNumber** parameter will now be added as dynamic content to the text property.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image203.png)
 
-1. We'll repeat the same steps for the RESUME NAME PLACEHOLDER. Scroll down to the line where you see the text property for RESUME NAME PLACEHOLDER. Highlight the placeholder value and delete it. Click in-between the double quotation marks and select the select the **lightning bolt icon** from the right.
+23. We'll repeat the same steps for the RESUME NAME PLACEHOLDER. Scroll down to the line where you see the text property for RESUME NAME PLACEHOLDER. Highlight the placeholder value and delete it. Click in-between the double quotation marks and select the select the **lightning bolt icon** from the right.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image204.png)
 
-1. In the **Dynamic Content** tab select the **ResumeTitle** parameter.
+24. In the **Dynamic Content** tab select the **ResumeTitle** parameter.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image205.png)
 
-1. The **ResumeTitle** parameter will now be added as dynamic content to the text property.
+25. The **ResumeTitle** parameter will now be added as dynamic content to the text property.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image206.png)
 
-1. We'll repeat the same steps for the **Due Date** value that represents when a recruiter should review the resume by. Scroll down to the line where you see the text property for May 21, 2023.
+26. We'll repeat the same steps for the **Due Date** value that represents when a recruiter should review the resume by. Scroll down to the line where you see the text property for May 21, 2023.
 
     ![Select Allow access](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image207.png)
 
-1. Delete this date placeholder value and click in-between the double quotation marks and select the **fx icon** from the right.
+27. Delete this date placeholder value and click in-between the double quotation marks and select the **fx icon** from the right.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image208.png)
 
-1. In the **Function** tab, enter the following expression and select **Add**.
+28. In the **Function** tab, enter the following expression and select **Add**.
 
     `addDays(utcNow(), 3, 'MMM dd, yyyy')`
 
@@ -1563,15 +1584,15 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image209.png)
 
-1. The expression will now be added to the text property.
+29. The expression will now be added to the text property.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image210.png)
 
-1. Lastly, we'll update the **URL** for the **url property** within the **actions** array property at the bottom of the JSON payload. This current placeholder URL will be replaced with the URL of the **Resume row** in the **Hiring Hub** model-driven app. This will allow the Recruiter to select the **Action.OpenURL** action of the adaptive card and be **directed** to the **Resume** in the model-driven app.
+30. Lastly, we'll update the **URL** for the **url property** within the **actions** array property at the bottom of the JSON payload. This current placeholder URL will be replaced with the URL of the **Resume row** in the **Hiring Hub** model-driven app. This will allow the Recruiter to select the **Action.OpenURL** action of the adaptive card and be **directed** to the **Resume** in the model-driven app.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image211.png)
 
-1. In the **Hiring Hub** model-driven app, open a row in the **Resumes** system view using the left hand side menu. The resume row will load as a form in the model-driven app.
+31. In the **Hiring Hub** model-driven app, open a row in the **Resumes** system view using the left hand side menu. The resume row will load as a form in the model-driven app.
 
     Copy the URL for the Resume row.
 
@@ -1579,25 +1600,25 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image213.png)
 
-1. Then navigate back to the agent flow, highlight the current placeholder URL value and **delete** it.
+32. Then navigate back to the agent flow, highlight the current placeholder URL value and **delete** it.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image214.png)
 
-1. Then **paste** the **copied URL** into the **url** property of the within the url property.
+33. Then **paste** the **copied URL** into the **url** property of the within the url property.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image215.png)
 
-1. You should see the following. Delete the GUID id value at the end. We'll replace this dynamic content - the **ResumeId** parameter.
+34. You should see the following. Delete the GUID id value at the end. We'll replace this dynamic content - the **ResumeId** parameter.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image216.png)
 
-1. Select the **lightning bolt icon** from the right.
+35. Select the **lightning bolt icon** from the right.
 
     In the **Dynamic Content** tab select the **ResumeId** parameter.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image217.png)
 
-1. The **ResumeId** will be added as dynamic content. The following highlighted in Yellow is your environment details of the **Hiring Hub** model-driven app.
+36. The **ResumeId** will be added as dynamic content. The following highlighted in Yellow is your environment details of the **Hiring Hub** model-driven app.
 
     | Parameter | Value | Explanation |
     |----------|----------|----------|
@@ -1607,21 +1628,21 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image218.png)
 
-1. We've completed configuring the **Post card in a chat or channel** action 👏🏻 Exit from the action configuration panel by selecting the **x** icon.
+37. We've completed configuring the **Post card in a chat or channel** action 👏🏻 Exit from the action configuration panel by selecting the **x** icon.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image219.png)
 
-1. Finally, we'll configure the last action, **Respond to the agent** by sending a text back to the agent to end the processing.
+38. Finally, we'll configure the last action, **Respond to the agent** by sending a text back to the agent to end the processing.
 
     In the **Respond to the agent** action, select **+Add an output**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image220.png)
 
-1. Select **Text** as the type of output.
+39. Select **Text** as the type of output.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image221.png)
 
-1. Enter the following details
+40. Enter the following details
 
     - Name - +++EndConversation+++
     - Value - +++Finished+++
@@ -1629,35 +1650,35 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image222.png)
 
 
-1. We've now completed configuring the agent flow. Select **Save draft** to save the agent flow. A confirmation message will appear once saved.
+41. We've now completed configuring the agent flow. Select **Save draft** to save the agent flow. A confirmation message will appear once saved.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image223.png)
 
-1. Before publishing the agent flow, we need to update the details for the agent flow. Select the **Overview** tab and select **Edit**.
+42. Before publishing the agent flow, we need to update the details for the agent flow. Select the **Overview** tab and select **Edit**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image224.png)
 
-1. Enter the Name as +++Notify Teams Applicant channel+++ and select the Refresh icon under Description to update it using AI.
+43. Enter the Name as +++Notify Teams Applicant channel+++ and select the Refresh icon under Description to update it using AI.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image225.png)
 
-1. Once the Description is populated, select **Save** to save the updated details for the agent flow.
+44. Once the Description is populated, select **Save** to save the updated details for the agent flow.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image226.png)
 
-1. Navigate back to the **Designer** tab and select **Publish** to publish the agent flow.
+45. Navigate back to the **Designer** tab and select **Publish** to publish the agent flow.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image227.png)
 
-1. A confirmation message will appear once published.
+46. A confirmation message will appear once published.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image228.png)
 
-1. The agent flow now needs to be added as a tool in the **Application Intake Agent**. Navigate back to the **Hiring Agent** and select the **Agents** tab, then select the **Application Intake Agent**.
+47. The agent flow now needs to be added as a tool in the **Application Intake Agent**. Navigate back to the **Hiring Agent** and select the **Agents** tab, then select the **Application Intake Agent**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image229.png)
 
-1. In the **Details** section of the agent, we'll update the **Description** field. Copy the following and paste and the end of the description text.
+48. In the **Details** section of the agent, we'll update the **Description** field. Copy the following and paste and the end of the description text.
 
     `and also notifies the Teams Applicant channel`
 
@@ -1665,11 +1686,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image230.png)
 
-1. Next, we'll add the agent flow as a tool. Scroll down to the **tools** section and select **+ Add**.
+49. Next, we'll add the agent flow as a tool. Scroll down to the **tools** section and select **+ Add**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image231.png)
 
-1. Select the **Flow** tab and choose the agent flow created earlier, **Notify Teams Applicant Channel**.
+50. Select the **Flow** tab and choose the agent flow created earlier, **Notify Teams Applicant Channel**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image232.png)
 
@@ -1679,11 +1700,11 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p17.png)
 
-1. Select **Add and configure** next.
+51. Select **Add and configure** next.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image233.png)
 
-1. In the **Inputs** section, the three inputs we configured earlier in the agent flow are visible. By default, the **Fill using** configuration is set to **Dynamically fill with AI**. We'll keep this setting as-is as the prompt from the event trigger will contain the parameter values that AI will extract.
+52. In the **Inputs** section, the three inputs we configured earlier in the agent flow are visible. By default, the **Fill using** configuration is set to **Dynamically fill with AI**. We'll keep this setting as-is as the prompt from the event trigger will contain the parameter values that AI will extract.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image234.png)
 
@@ -1691,15 +1712,15 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/p18.png)
 
-1. Now that the tool has been added to the **Application Intake Agent**, the instructions of the agent needs to be updated. Select the **back arrow**.
+53. Now that the tool has been added to the **Application Intake Agent**, the instructions of the agent needs to be updated. Select the **back arrow**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image235.png)
 
-1. Select the **Application Intake Agent** in the **Agents** tab of the **Hiring Agent**.
+54. Select the **Application Intake Agent** in the **Agents** tab of the **Hiring Agent**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image236.png)
 
-1. In the **Instructions** field, enter a new line after +++Post-Upload+++ instructions. Copy and paste the following instructions.
+55. In the **Instructions** field, enter a new line after +++Post-Upload+++ instructions. Copy and paste the following instructions.
     ```
     Process for Resume Upload via Email
     1. When you receive a message, **Send [ResumeId (text)] = "1680265f-5793-f011-b41b-7c1e525be9f7" and [ResumeTitle (text_1)] = "TAYLOR TESTPERSON (FICTITIOUS).pdf" and [ResumeNumber (text_2)]= "R01026" to the Tool "Notify Teams Applicant channel"** in the child agent "Application Intake Agent", call [AGENT FLOW PLACEHOLDER]
@@ -1707,31 +1728,31 @@ In this task, you will create a Team and Channel in MS Teams which will be used 
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image237.png)
 
-1. Highlight the \[AGENT FLOW PLACEHOLDER\] text.
+56. Highlight the \[AGENT FLOW PLACEHOLDER\] text.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image238.png)
 
-1. Enter the forward slash character, /, and select the **Notify Teams Applicant Channel** tool.
+57. Enter the forward slash character, /, and select the **Notify Teams Applicant Channel** tool.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image239.png)
 
-1. The agent flow will now be invoked by the **Application Intake Agent** as per the instructions, after the last action (**Sends a prompt to the specified copilot for processing**) in the event trigger sends the prompt that contains the parameter values back to the agent.
+58. The agent flow will now be invoked by the **Application Intake Agent** as per the instructions, after the last action (**Sends a prompt to the specified copilot for processing**) in the event trigger sends the prompt that contains the parameter values back to the agent.
 
     Select **Save** to save the updated instructions for the **Application Intake Agent**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image240.png)
 
-1. The instructions will now be updated once the agent has been saved.
+59. The instructions will now be updated once the agent has been saved.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image241.png)
 
-1. We now need to **Publish** the **Hiring Agent**. Select **Publish** on the upper right, and in the **Publish this agent modal** that appears select **Publish**.
+60. We now need to **Publish** the **Hiring Agent**. Select **Publish** on the upper right, and in the **Publish this agent modal** that appears select **Publish**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image242.png)
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image243.png)
 
-1. Once published, a confirmation message will appear that the agent has been published.
+61. Once published, a confirmation message will appear that the agent has been published.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image244.png)
 
@@ -1770,43 +1791,43 @@ In this exercise, you will test the event trigger that is created in this lab.
     Taylor Testperson
     ```
 
-1. **Send** the email once composed from your mail box.
+2. **Send** the email once composed from your mail box.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image245.png)
 
-1. In +++https://make.powerautomate.com/+++, for the event trigger flow, (select **Flows** -\> **When a new email arrives from an applicant**) select the **Refresh** icon to view the flow run that **succeeded** for the sent email.
+3. In +++https://make.powerautomate.com/+++, for the event trigger flow, (select **Flows** -\> **When a new email arrives from an applicant**) select the **Refresh** icon to view the flow run that **succeeded** for the sent email.
 
     ![A screenshot of a computer screen AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image246.png)
 
-1. Back in Copilot Studio in the Hiring Agent select the **Activity** tab. The **Activity** tab will load which will display all the activities of the **Hiring Agent**. There will be an activity with the name value of +++Automated+++ that has a status of **Complete**. This activity represents the event trigger and the agent flow that was invoked.
+4. Back in Copilot Studio in the Hiring Agent select the **Activity** tab. The **Activity** tab will load which will display all the activities of the **Hiring Agent**. There will be an activity with the name value of +++Automated+++ that has a status of **Complete**. This activity represents the event trigger and the agent flow that was invoked.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image247.png)
 
-1. Select the activity, and select the event trigger in the activity map. On the right hand side panel, notice how the input parameters in the prompt contain the Resume Id, Resume Title and Resume Number parameter values from the **Dataverse** row that was created. This was from the dynamic content values configured earlier in **Automate uploading resumes to Dataverse received by email**.
+5. Select the activity, and select the event trigger in the activity map. On the right hand side panel, notice how the input parameters in the prompt contain the Resume Id, Resume Title and Resume Number parameter values from the **Dataverse** row that was created. This was from the dynamic content values configured earlier in **Automate uploading resumes to Dataverse received by email**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image248.png)
 
-1. Navigate back to the **Hiring Hub** model-driven app and in the **Resumes system view**, select **Refresh** to refresh the view. The newly created row for the resume that was sent by email will now be listed as it was created through the event trigger.
+6. Navigate back to the **Hiring Hub** model-driven app and in the **Resumes system view**, select **Refresh** to refresh the view. The newly created row for the resume that was sent by email will now be listed as it was created through the event trigger.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image249.png)
 
-1. Navigate back to Copilot Studio and select the **Notify Teams Applicant Channel** agent flow within the **Application Intake Agent** in the activity map. On the right hand side panel, notice how the inputs have values from the Dataverse row. This was from the prompt sent by the last action (**Sends a prompt to the specified copilot for processing**) in the event trigger that contains the parameter values from the newly created Dataverse row. This is how we can pass parameter values from event triggers to agent flows.
+7. Navigate back to Copilot Studio and select the **Notify Teams Applicant Channel** agent flow within the **Application Intake Agent** in the activity map. On the right hand side panel, notice how the inputs have values from the Dataverse row. This was from the prompt sent by the last action (**Sends a prompt to the specified copilot for processing**) in the event trigger that contains the parameter values from the newly created Dataverse row. This is how we can pass parameter values from event triggers to agent flows.
 
     ![A screenshot of a chat AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image250.png)
 
-1. Finally, let's take a look at the adaptive card posted to the channel in **Microsoft Teams**. So navigate back to Teams tab, in the channel, we'll see the adaptive card that displays the information about the newly created Resume row in Dataverse. Hover over the hyperlink at the start of the adaptive card, notice how the URL is the Resumes system view URL that we configured earlier in the JSON payload of the adaptive card.
+8. Finally, let's take a look at the adaptive card posted to the channel in **Microsoft Teams**. So navigate back to Teams tab, in the channel, we'll see the adaptive card that displays the information about the newly created Resume row in Dataverse. Hover over the hyperlink at the start of the adaptive card, notice how the URL is the Resumes system view URL that we configured earlier in the JSON payload of the adaptive card.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image251.png)
 
-1. Select the hyperlink, and you'll be directed to the Resumes system view in the **Hiring Hub** model-driven app on your browser.
+9. Select the hyperlink, and you'll be directed to the Resumes system view in the **Hiring Hub** model-driven app on your browser.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image252.png)
 
-1. Navigate back to the adaptive card posted to the channel in Microsoft Teams. This time, hover over **View Resume** which is the Action.OpenURL action of the adaptive card. Notice how the URL is the Resumes row that we configured earlier in the JSON payload of the adaptive card.
+10. Navigate back to the adaptive card posted to the channel in Microsoft Teams. This time, hover over **View Resume** which is the Action.OpenURL action of the adaptive card. Notice how the URL is the Resumes row that we configured earlier in the JSON payload of the adaptive card.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image253.png)
 
-1. Select the action, and you'll be directed to the Resume row form in the Hiring Hub model-driven app on your browser.
+11. Select the action, and you'll be directed to the Resume row form in the Hiring Hub model-driven app on your browser.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2012/media/image254.png)
 
