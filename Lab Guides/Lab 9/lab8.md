@@ -344,8 +344,8 @@ In this task, you will test the Repair Service Agent that you just created.
 
    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
 
-6. Enter the prompt: +++What are the vehicle details?+++
-   ![](./media/img001.png)
+6. Enter the prompt: +++What are the Toyota Corolla details?+++
+   ![](./media/pic11.png)
 
 7. If there is a pop-up that asks for the connection to the API, select **Allow**.
 
@@ -353,7 +353,7 @@ In this task, you will test the Repair Service Agent that you just created.
    
 8. This initiates the conversation with your agent, and you can see the response from the agent with the list of repairs.
 
-   ![](./media/img002.png)
+   ![](./media/pic22.png)
 
 
 ## Exercise 2: Enhance Agent capabilities
@@ -599,9 +599,11 @@ In this task, you will take the updated agent who is also now a repairs analyst 
    6. Open Microsoft Copilot +++https://m365.cloud.microsoft/chat+++, refresh the page. And locate RepairServiceAgent from the Agents menu list.
 
 7. In the **RepairServiceAgent**, enter the following prompt:
-    `Classify repair items based on title into three distinct categories: Routine Maintenance, Critical, and Low Priority. Then, generate a chart displaying the percentage representation of each category.`
+    `Classify repair items into Routine Maintenance, Critical, and Low Priority and generate a chart.`
 
-    ![](./media/img87.png)
+    ![](./media/pic23.png)
+   
+    ![](./media/pic24.png)
   
 8. Open the link +++https://dev.teams.microsoft.com+++/
 
