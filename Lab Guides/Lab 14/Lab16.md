@@ -230,6 +230,8 @@ In this task, you will create a Fabric workspace and Lakehouse, and load structu
 
     ![](./media/pp3.png)
 
+    **Note:** The screenshots provided in this lab guide may differ slightly from the actual interface due to ongoing product updates and UI changes. Some labels, layouts, or options may vary. Please refer to the latest available interface and follow the equivalent steps to complete the tasks.
+
 3. Enter the name of the workspace as +++fabws@lab.LabInstance.Id+++ and select **Apply**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2014/media/image67.png)
