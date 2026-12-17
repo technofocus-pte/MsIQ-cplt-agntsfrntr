@@ -100,9 +100,9 @@ In this exercise, you will import a pre-existing Solution.
    
 3.  Select three dots(...) and then select **Open classic experience**. Then select **Skip Feedback**
    
-   ![](./media/pp1.png)
-   
-   ![](./media/pp2.png)
+     ![](./media/pp1.png)
+     
+     ![](./media/pp2.png)
 
 4. Select the **...** in the left navigation and select **Solutions.**
 
